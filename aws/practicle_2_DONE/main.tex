@@ -1,0 +1,126 @@
+
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{mathptmx}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{setspace}
+\usepackage{titlesec}
+
+\setstretch{1.15}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+\title{practical .No 2}
+\begin{document}
+
+\begin{center}
+    {\Large\textbf{ Practical .No 2  \\Artificial Neural Networks}}\\[0.5cm]
+    By Krushna Ranade
+\end{center}
+
+\vspace{0.5cm}
+
+\section{Foundations of Artificial Neural Networks}
+
+Artificial Neural Networks (ANNs) are computational models inspired by the structure and functioning of the human brain. They are an important part of artificial intelligence and machine learning, designed to recognize patterns, process information, and solve complex problems. ANNs consist of interconnected processing units called neurons that learn from data and improve their performance through training.
+
+\subsection{Structure and Components of Neural Networks}
+
+An artificial neural network is generally organized into multiple layers. Each layer contains neurons that receive input, perform mathematical operations, and pass the processed information to the next layer.
+
+In a basic neural network, information flows from the input layer through one or more hidden layers and finally reaches the output layer.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Input Layer:} Receives the input data and transfers the information to the hidden layers.
+
+    \item \textbf{Hidden Layer:} Processes input information using weights, biases, and activation functions to identify important patterns.
+
+    \item \textbf{Output Layer:} Produces the final result, such as a predicted value or classification.
+
+    \item \textbf{Weights and Biases:} Weights determine the importance of connections between neurons, while biases help adjust the output of each neuron.
+\end{itemize}
+
+\newpage
+
+\section{Architectures and Learning Paradigms}
+
+\begin{minipage}[t]{0.48\textwidth}
+\textbf{Feedforward Neural Networks}
+
+Feedforward Neural Networks are the simplest type of artificial neural network in which information moves in only one direction, from the input layer to the output layer. They do not contain feedback connections or loops.
+
+\textbf{Core Concept:} Each neuron receives input values, processes them using weights, biases, and an activation function, and passes the output to the next layer.
+
+\textbf{Primary Objective:} Learn relationships between input data and output values to perform classification and prediction tasks.
+
+\textbf{Key Types:}
+\begin{itemize}[leftmargin=1em]
+    \item Single-Layer Perceptron
+    \item Multi-Layer Perceptron (MLP)
+    \item Deep Feedforward Networks
+\end{itemize}
+
+\textbf{Advantages:} Simple architecture, easy implementation, and effective performance in classification and numerical prediction problems.
+
+\textbf{Applications:} Pattern recognition, handwritten digit recognition, and basic prediction systems.
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+\textbf{Recurrent Neural Networks}
+
+Recurrent Neural Networks (RNNs) are specialized neural networks designed to process sequential data. Unlike feedforward networks, they contain feedback connections that allow information from previous steps to influence the current output.
+
+\textbf{Core Concept:} RNNs maintain a hidden state that stores information from previous inputs. This helps the network understand relationships and patterns in sequential data.
+
+\textbf{Primary Objective:} Learn sequential relationships and use previous information to process current inputs.
+
+\textbf{Key Types:}
+\begin{itemize}[leftmargin=1em]
+    \item Simple Recurrent Neural Networks
+    \item Long Short-Term Memory (LSTM)
+    \item Gated Recurrent Units (GRU)
+\end{itemize}
+
+\textbf{Advantages:} Suitable for sequential data, capable of retaining information from previous inputs, and useful for identifying time-dependent patterns.
+
+\textbf{Applications:} Speech recognition, language processing, text prediction, and time-series forecasting.
+\end{minipage}
+
+\vspace{0.6cm}
+
+\subsection{Learning Process and Model Optimization}
+
+The learning process of an artificial neural network involves training the model using input data and adjusting its weights and biases to reduce prediction errors. Initially, weights are assigned values, and the network produces an output through forward propagation.
+
+The predicted output is compared with the actual output using a loss function. Backpropagation calculates the errors, and optimization algorithms such as Gradient Descent update the weights to improve accuracy.
+
+
+
+\vspace{0.4cm}
+
+\textbf{Applications of Artificial Neural Networks}
+
+Artificial Neural Networks are widely used in different fields because of their ability to learn complex patterns from data.
+
+\begin{itemize}[leftmargin=1.5em]
+    \item \textbf{Healthcare:} Used for medical image analysis and disease prediction.
+
+    \item \textbf{Finance:} Helps in fraud detection and financial forecasting.
+
+    \item \textbf{Education:} Supports intelligent tutoring systems and personalized learning.
+
+    \item \textbf{Transportation:} Used in traffic prediction and autonomous vehicle systems.
+
+    \item \textbf{Communication:} Supports speech recognition and language translation.
+\end{itemize}
+
+\section*{Conclusion}
+
+Artificial Neural Networks are an important technology in artificial intelligence and machine learning. Their structure is inspired by the human brain and consists of interconnected neurons arranged in different layers. They learn through training processes such as forward propagation and backpropagation, which help improve their accuracy over time.
+
+Different architectures, such as Feedforward Neural Networks and Recurrent Neural Networks, are designed to solve different types of problems. Due to their ability to recognize patterns, make predictions, and process complex information, ANNs are widely applied in healthcare, finance, education, transportation, and communication.
+
+\textbf{Thus, Artificial Neural Networks play an important role in developing intelligent systems and solving real-world problems.}
+
+\end{document}

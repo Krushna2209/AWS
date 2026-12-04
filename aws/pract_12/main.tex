@@ -1,0 +1,88 @@
+
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+\usepackage{enumitem}
+\usepackage{newtxtext}
+\usepackage{newtxmath}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Practical 12}
+\fancyhead[R]{Krushna Ranade}
+\fancyfoot[C]{\thepage}
+
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setstretch{1.12}
+
+\begin{document}
+
+\begin{center}
+    \vspace*{0.4cm}
+    {\large \textbf{Practical 12}}\\[4pt]
+    {\LARGE \textbf{Peer Review}}
+\end{center}
+
+\vspace{0.4cm}
+
+\noindent
+\textbf{\large Reviewer's Comments}
+
+\vspace{0.3cm}
+
+\begin{enumerate}[leftmargin=*, itemsep=10pt]
+
+\item \textbf{Abstract and research mismatch:}
+The abstract discusses machine learning, deep learning, natural language processing, and anomaly detection. However, the results section mainly focuses on SSDP and DDoS attack detection. The abstract should clearly represent the actual research scope and objectives.
+
+\item \textbf{Incorrect author information:}
+The author block contains placeholder-looking ORCID numbers, generic email addresses, a Springer website link, and unrelated institutional details such as ABC Institute and Rupert-Karls-University Heidelberg. These details should be replaced with verified author and affiliation information.
+
+\item \textbf{Lack of a clear research gap:}
+The introduction explains the importance of AI in cybersecurity but does not clearly identify the limitations of existing research or explain what specific problem this study intends to solve.
+
+\item \textbf{Incomplete references:}
+The background research section cites sources [1--14], whereas the bibliography contains only five entries. Several entries also contain template text such as ``Author, F.'' and ``Article title'' instead of actual publication details. All references should be verified and completed.
+
+\item \textbf{Insufficient methodology details:}
+The methodology mentions data cleaning, normalization, training and testing datasets, and model evaluation. However, it does not identify the actual datasets, specific algorithms, model configurations, or experimental parameters used in the research.
+
+\item \textbf{Missing experimental comparison:}
+The methodology claims that AI models are compared with traditional cybersecurity approaches, but the paper does not present an actual comparative analysis or numerical results demonstrating the improvement.
+
+\item \textbf{Incomplete comparison table:}
+Table 1 presents machine learning techniques and their accuracy values for IoT attack detection, but the sources of these values are not provided. Several technical abbreviations, including OS-ELM, TAB, and DFEL, are also not explained.
+
+\item \textbf{Inconsistent research focus:}
+The earlier sections discuss general AI-based cybersecurity applications, whereas the results section introduces SSDP and DDoS attack detection as the core research objective. The connection between these topics is not properly established.
+
+\item \textbf{Unnecessary theorem and proof:}
+The manuscript includes a theorem stating that AI improves cybersecurity, followed by a proof based on general explanations. However, this statement is not developed as a mathematical or formally testable theorem and does not fit naturally into the research paper.
+
+\item \textbf{Repetition of content:}
+The benefits of AI in cybersecurity, including faster threat detection, improved accuracy, continuous monitoring, and reduced human effort, are discussed repeatedly in different sections. These repeated explanations should be consolidated.
+
+\item \textbf{Incorrect figure numbering and captions:}
+Figure 1 has the generic caption ``image'', while another figure is labelled Figure 3 without a clearly identifiable Figure 2. The figures also lack sufficiently descriptive captions explaining their actual content.
+
+\item \textbf{Mismatch between methodology and findings:}
+The results section discusses autoencoders, dimensionality reduction, and reduced false positives. However, the methodology does not explain the implementation, training, or evaluation of autoencoders. This creates a gap between the proposed methodology and the reported findings.
+
+\item \textbf{Weak background research:}
+The background research section discusses general AI applications such as Siri, Google search engines, and facial recognition. However, it does not provide a sufficiently focused review of previous research on AI-based intrusion detection and cybersecurity mechanisms.
+
+\item \textbf{Insufficient technical explanation of privacy mechanisms:}
+The cybersecurity and privacy section claims that AI supports encryption and prevents unauthorized access but does not explain the specific AI techniques or mechanisms involved. More technical details and supporting references are required.
+
+\item \textbf{Unsupported results and findings:}
+The results section claims that autoencoders improve detection accuracy, reduce false positives, and provide better performance. It also mentions a confusion matrix, but no actual confusion matrix or corresponding experimental results are presented to verify these claims.
+
+\end{enumerate}
+
+\end{document}

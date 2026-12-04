@@ -1,0 +1,72 @@
+\documentclass[12pt, a4paper]{article}
+
+\usepackage[utf8]{inputenc} 
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{xcolor} 
+
+
+\title{ Practical No .1\\Sections and Text Formatting in LaTex }
+\author{Krushna Ranade}
+\date{3 September 2026}
+\begin{document}
+
+\maketitle
+
+\section{Introduction to the Document}
+This is a standard section. LaTeX automatically handles the numbering and adds it to the table of contents. You can write regular paragraphs here. To start a new paragraph, simply leave a blank line in your code.
+
+\subsection{Background Information}
+This is a subsection. Use it to break down your main sections into smaller, logical parts.
+
+\subsubsection{Historical Context}
+This is a subsubsection, which represents the third level of headings in the article class. 
+
+\section{Text Formatting Examples}
+This section demonstrates how to format text inside your document to emphasize specific words or phrases.
+
+\subsection{Font Styles}
+You can easily change the appearance of your text:
+\begin{itemize}
+    \item \textbf{Bold Text:} Use \texttt{\textbackslash textbf\{...\}} to make text \textbf{bold}.
+    \item \textit{Italic Text:} Use \texttt{\textbackslash textit\{...\}} to make text \textit{italicized} for emphasis.
+    \item \underline{Underlined Text:} Use \texttt{\textbackslash underline\{...\}} to \underline{underline} text.
+    \item \texttt{Monospace Text:} Use \texttt{\textbackslash texttt\{...\}} for \texttt{code blocks} or fixed-width fonts.
+\end{itemize}
+
+\subsection{Combining Formats and Adding Color}
+You can also nest formatting commands to create \textbf{\textit{bold and italicized text}}. 
+
+Using the \texttt{xcolor} package, you can change text colors easily. For example, you can write text in {blue}, {red}, or {olive green} to highlight important notes.
+
+\section{Organizing Information with Lists}
+Lists are an excellent way to keep your document highly scannable and neat.
+
+\subsection{Numbered Lists}
+For sequential steps, use the \texttt{enumerate} environment:
+\begin{enumerate}
+    \item This is the first item.
+    \item This is the second item.
+    \item This is the third item.
+\end{enumerate}
+
+\subsection{Bullet Points}
+For non-sequential items, use the \texttt{itemize} environment:
+\begin{itemize}
+    \item First bullet point.
+    \item Second bullet point.
+    \item Third bullet point.
+\end{itemize}
+
+\section*{Conclusion}
+This basic structure gives you a solid foundation for building reports, essays, or assignments on Overleaf. You can copy and paste this code directly into your \texttt{main.tex} file and hit "Recompile. thus we succesfully  created basuc structurd documents with sections ,subsections , and text formating"
+
+
+
+\vspace{1cm}
+\begin{flushright}
+\textbf{Name- Krushna Ranade}\\
+\vspace{0.1cm}
+\textbf{PRN - 26070521324}
+\end{flushright}
+\end{document}

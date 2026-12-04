@@ -1,0 +1,69 @@
+\documentclass[a4paper,12pt]{article}
+
+\usepackage[margin=1in,headheight=15pt]{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{Krushna Ranade}
+\fancyfoot[R]{PRN : 26070521324}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\fancypagestyle{plain}{
+\fancyhf{}
+\fancyhead[R]{Krushna Ranade}
+\fancyfoot[R]{PRN : 260700521324}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+}
+\begin{document}
+\begin{center}
+    {\Large Practical No. 3 (C)\\
+ \vspace{0.3cm}
+Krushna Ranade 
+ \vspace{0.3cm}\\
+October 25, 2026
+\end {center}
+\section*{Introduction}
+This document includes the demonstration of architecture of Quantum Computing.
+\section*{What is Quantum Computing?}
+
+Quantum computing is a multidisciplinary field of computer science and physics that uses the principles of quantum mechanics to process information exponentially faster than classical supercomputers for specific tasks.
+
+\section*{Architecture of Quantum Computing}
+
+Quantum computing architecture organizes hardware, control systems, and software into a structured stack designed to generate, manipulate, and correct quantum states.
+
+Architecture Layer Stack
+
+\begin{itemize}
+
+    \item \textbf{Physical Layer:} The raw hardware containing qubits, optical microcavities, or spin states manipulated by physical pulses.
+
+    \item \textbf{Virtual Layer:} Decoupling and compensation sequences that suppress pulse errors and noise.
+
+    \item \textbf{Quantum Error Correction Layer:} Fault-tolerant tracking mechanisms (such as surface codes) that preserve logical qubit integrity.
+
+    \item \textbf{Logical Layer:} Error-corrected logical qubits, magic-state factories, and core quantum gate operations.
+
+    \item \textbf{Compiler and Software Layer:} Frameworks like IBM Quantum (Qiskit) or open-source compilers that translate algorithms into hardware-level pulses.
+
+\end{itemize}
+\newpage
+\begin{itemize}
+    \item \textbf{Application Layer:} High-level workloads such as quantum chemistry simulation, optimization, or Shor's algorithm running on IBM Quantum Systems and hybrid architectures.
+\end{itemize}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.5\linewidth]{Screenshot 2026-11-05 211040.png}
+    \label{fig:placeholder}
+\end{figure}
+\section*{Conclusion}
+
+Thus we have successfully demonstrated the Architecture of the chosen topic that is Quantum Computing.
+
+\end{document}
